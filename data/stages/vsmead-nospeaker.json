@@ -15,9 +15,8 @@
    "animations": [
     {
      "animType": null,
-     "assetPath": "stages/vsMead/vsmeadwave",
+     "assetPath": null,
      "atlasSettings": null,
-     "looped": true,
      "name": "dark",
      "prefix": "wave dark",
      "renderType": null
@@ -25,12 +24,111 @@
    ],
    "assetPath": "stages/vsMead/vsmeadwave",
    "atlasSettings": null,
-   "danceEvery": 1,
-   "name": "WaveDark",
-   "position": [-954, 100],
+   "name": "WaveDark1",
+   "position": [225, 103],
    "scale": 1,
    "scroll": [0.4, 0.4],
-   "startingAnimation": "dark",
+   "startingAnimation": "",
+   "zIndex": 1
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "dark",
+     "prefix": "wave dark",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "name": "WaveDark2",
+   "position": [455, 103],
+   "scale": 1,
+   "scroll": [0.4, 0.4],
+   "startingAnimation": "",
+   "zIndex": 1
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "dark",
+     "prefix": "wave dark",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "name": "WaveDark3",
+   "position": [685, 103],
+   "scale": 1,
+   "scroll": [0.4, 0.4],
+   "startingAnimation": "",
+   "zIndex": 1
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "dark",
+     "prefix": "wave dark",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "name": "WaveDark4",
+   "position": [915, 103],
+   "scale": 1,
+   "scroll": [0.4, 0.4],
+   "startingAnimation": "",
+   "zIndex": 1
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "dark",
+     "prefix": "wave dark",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "name": "WaveDark5",
+   "position": [1145, 103],
+   "scale": 1,
+   "scroll": [0.4, 0.4],
+   "startingAnimation": "",
+   "zIndex": 1
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "dark",
+     "prefix": "wave dark",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "name": "WaveDark6",
+   "position": [-10, 103],
+   "scale": 1,
+   "scroll": [0.4, 0.4],
+   "startingAnimation": "",
    "zIndex": 1
   },
   {
@@ -81,9 +179,8 @@
    "animations": [
     {
      "animType": null,
-     "assetPath": "stages/vsMead/vsmeadwave",
+     "assetPath": null,
      "atlasSettings": null,
-     "looped": true,
      "name": "OG",
      "prefix": "wave og",
      "renderType": null
@@ -92,11 +189,290 @@
    "assetPath": "stages/vsMead/vsmeadwave",
    "atlasSettings": null,
    "blend": "screen",
-   "danceEvery": 1,
-   "name": "WaveOG",
-   "position": [-1064, 719],
+   "name": "WaveOG1",
+   "position": [-954, 700],
    "scale": 1,
-   "startingAnimation": "OG",
+   "startingAnimation": "",
+   "zIndex": 500
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "OG",
+     "prefix": "wave og",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "blend": "screen",
+   "name": "WaveOG2",
+   "position": [-720, 700],
+   "scale": 1,
+   "startingAnimation": "",
+   "zIndex": 500
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "OG",
+     "prefix": "wave og",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "blend": "screen",
+   "name": "WaveOG3",
+   "position": [-485, 700],
+   "scale": 1,
+   "startingAnimation": "",
+   "zIndex": 500
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "OG",
+     "prefix": "wave og",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "blend": "screen",
+   "name": "WaveOG4",
+   "position": [-250, 700],
+   "scale": 1,
+   "startingAnimation": "",
+   "zIndex": 500
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "OG",
+     "prefix": "wave og",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "blend": "screen",
+   "name": "WaveOG5",
+   "position": [-15, 700],
+   "scale": 1,
+   "startingAnimation": "",
+   "zIndex": 500
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "OG",
+     "prefix": "wave og",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "blend": "screen",
+   "name": "WaveOG6",
+   "position": [220, 700],
+   "scale": 1,
+   "startingAnimation": "",
+   "zIndex": 500
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "OG",
+     "prefix": "wave og",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "blend": "screen",
+   "name": "WaveOG7",
+   "position": [455, 700],
+   "scale": 1,
+   "startingAnimation": "",
+   "zIndex": 500
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "OG",
+     "prefix": "wave og",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "blend": "screen",
+   "name": "WaveOG8",
+   "position": [690, 700],
+   "scale": 1,
+   "startingAnimation": "",
+   "zIndex": 500
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "OG",
+     "prefix": "wave og",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "blend": "screen",
+   "name": "WaveOG9",
+   "position": [925, 700],
+   "scale": 1,
+   "startingAnimation": "",
+   "zIndex": 500
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "OG",
+     "prefix": "wave og",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "blend": "screen",
+   "name": "WaveOG10",
+   "position": [1160, 700],
+   "scale": 1,
+   "startingAnimation": "",
+   "zIndex": 500
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "OG",
+     "prefix": "wave og",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "blend": "screen",
+   "name": "WaveOG11",
+   "position": [1395, 700],
+   "scale": 1,
+   "startingAnimation": "",
+   "zIndex": 500
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "OG",
+     "prefix": "wave og",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "blend": "screen",
+   "name": "WaveOG12",
+   "position": [1630, 700],
+   "scale": 1,
+   "startingAnimation": "",
+   "zIndex": 500
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "OG",
+     "prefix": "wave og",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "blend": "screen",
+   "name": "WaveOG13",
+   "position": [1865, 700],
+   "scale": 1,
+   "startingAnimation": "",
+   "zIndex": 500
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "OG",
+     "prefix": "wave og",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "blend": "screen",
+   "name": "WaveOG14",
+   "position": [2100, 700],
+   "scale": 1,
+   "startingAnimation": "",
+   "zIndex": 500
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": null,
+     "atlasSettings": null,
+     "name": "OG",
+     "prefix": "wave og",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "blend": "screen",
+   "name": "WaveOG15",
+   "position": [2335, 700],
+   "scale": 1,
+   "startingAnimation": "",
    "zIndex": 500
   }
  ],

@@ -1,0 +1,121 @@
+package TheMirrorOfTruth.songs;
+
+import funkin.play.PlayState;
+import funkin.graphics.FunkinSprite;
+import funkin.play.stage.Stage;
+import flixel.FlxSprite;
+import flixel.util.FlxTimer;
+import funkin.audio.FunkinSound;
+import funkin.graphics.shaders.OverlayBlend;
+import funkin.FunkinMemory;
+import funkin.audio.visualize.ABotVis;
+
+class VsMeadNoSpeakerStage extends Stage
+{
+  public function new()
+  {
+    super('vsmead-nospeaker');
+  }
+
+  var wave:ABotVis;
+
+  public override function onCreate(event:ScriptEvent):Void
+  {
+    super.onCreate(event);
+
+    wave = new ABotVis(FlxG.sound.music, false);
+  }
+
+  public override function onUpdate(event:UpdateScriptEvent):Void
+  {
+    super.onUpdate(event);
+
+    synchronizeShader();
+  }
+
+  var currentShader:FlxRuntimeShader = null;
+
+  function synchronizeShader():Void
+  {
+    if (currentShader == this.shader) return;
+
+    currentShader = this.shader;
+
+    wave.shader = currentShader;
+
+    for (member in wave.members)
+    {
+      member.shader = currentShader;
+    }
+
+    trace("Synchronized shader between children!");
+  }
+
+  public override function onSongStart(event:ScriptEvent):Void
+  {
+    var wave = getNamedProp(
+      'WaveOG1', 
+      'WaveOG2', 
+      'WaveOG3', 
+      'WaveOG4', 
+      'WaveOG5', 
+      'WaveOG6', 
+      'WaveOG7', 
+      'WaveOG8', 
+      'WaveOG9', 
+      'WaveOG10', 
+      'WaveOG11', 
+      'WaveOG12', 
+      'WaveOG13', 
+      'WaveOG14', 
+      'WaveOG15', 
+      'WaveDark1', 
+      'WaveDark2', 
+      'WaveDark3', 
+      'WaveDark4', 
+      'WaveDark5', 
+      'WaveDark6' 
+      );
+
+    getNamedProp(
+      'WaveOG1', 
+      'WaveOG2', 
+      'WaveOG3', 
+      'WaveOG4', 
+      'WaveOG5', 
+      'WaveOG6', 
+      'WaveOG7', 
+      'WaveOG8', 
+      'WaveOG9', 
+      'WaveOG10', 
+      'WaveOG11', 
+      'WaveOG12', 
+      'WaveOG13', 
+      'WaveOG14', 
+      'WaveOG15').animation.play('OG');
+
+    getNamedProp(
+      'WaveDark1', 
+      'WaveDark2', 
+      'WaveDark3', 
+      'WaveDark4', 
+      'WaveDark5', 
+      'WaveDark6').animation.play('dark');
+
+    wave.snd = FlxG.sound.music;
+    wave.initAnalyzer();
+    wave.alpha = 1;
+  }
+
+  public override function onSongRetry(event:SongRetryEvent):Void
+  {
+    super.onSongRetry();
+    wave.dumpSound();
+  }
+
+  public override function onSongEnd(event:ScriptEvent):Void
+  {
+    super.onSongEnd();
+    wave.dumpSound();
+  }
+}
