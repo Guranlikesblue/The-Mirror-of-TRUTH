@@ -1,0 +1,15 @@
+{
+    "title": "The Mirror of TRUTH",
+    "id": "TheMirrorOfTruth",
+    "description": "A cover inspired by Chapter 5 of Oreca Battle 2",
+    "author": [
+    {
+      "name": "Guranlikesblue",
+      "role": "Artist, Animator, Programmer, and other",
+      "url": "https://bsky.app/profile/guranlikesblue.bsky.social"
+    }
+    ],
+    "api_version": "0.8.4",
+    "mod_version": "1.1.1",
+    "license": "CC BY 4.0,MIT"
+}

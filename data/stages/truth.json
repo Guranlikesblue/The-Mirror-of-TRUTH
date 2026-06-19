@@ -1,0 +1,78 @@
+{
+ "version": "1.0.2",
+ "name": "Truth",
+ "props": [
+  {
+   "assetPath": "stages/truth/Skytruth",
+   "atlasSettings": null,
+   "name": "Skytruth",
+   "position": [-301, -252],
+   "scale": 1,
+   "startingAnimation": ""
+  },
+  {
+   "assetPath": "stages/truth/mirrortruth",
+   "atlasSettings": null,
+   "name": "mirrortruth",
+   "position": [-314, -260],
+   "scale": 1,
+   "startingAnimation": ""
+  },
+  {
+   "animations": [
+        {
+          "name": "idle",
+          "prefix": "truth idle",
+          "frameRate": 24,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "name": "reflect",
+          "prefix": "truth reflect",
+          "frameRate": 24,
+          "flipX": false,
+          "flipY": false
+        }
+      ],
+   "assetPath": "stages/truth/reflecttruth",
+   "atlasSettings": null,
+   "blend": "add",
+   "danceEvery": 0,
+   "name": "reflecttruth",
+   "position": [-300, -200],
+   "scale": 1,
+   "animType": "sparrow",
+   "startingAnimation": "idle",
+   "zIndex": 350
+  },
+  {
+   "assetPath": "stages/truth/BGtruth",
+   "atlasSettings": null,
+   "name": "BGtruth",
+   "position": [-255, -202],
+   "scale": 0.95,
+   "startingAnimation": "",
+   "zIndex": 400
+  }
+ ],
+ "characters": {
+  "bf": {
+   "cameraOffsets": [0, -150],
+   "position": [680, 1051],
+   "zIndex": 300
+  },
+  "dad": {
+   "cameraOffsets": [0, -150],
+   "position": [680, 1051],
+   "zIndex": 300
+  },
+  "gf": {
+   "cameraOffsets": [0, 0],
+   "position": [739.5, 791],
+   "zIndex": 100
+  }
+ },
+ "directory": "shared",
+ "cameraZoom": 0.9
+}

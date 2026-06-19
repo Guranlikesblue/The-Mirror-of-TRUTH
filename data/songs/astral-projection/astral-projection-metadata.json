@@ -1,0 +1,40 @@
+{
+ "version": "2.2.4",
+ "songName": "Astral Projection",
+ "artist": "Saruky",
+ "charter": "Guranlikesblue",
+ "offsets": { },
+ "playData": {
+  "difficulties": [
+   "normal"
+  ],
+  "characters": {
+   "player": "bf-null",
+   "girlfriend": "gf-null",
+   "opponent": "vetch",
+   "opponentVocals": [
+    "opponent"
+   ],
+   "playerVocals": [
+    "truth"
+   ]
+  },
+  "stage": "truth",
+  "noteStyle": "funkin",
+  "ratings": {
+   "normal": 7
+  },
+  "album": "mirror",
+  "stickerPack": "oreca2",
+  "previewEnd": 0.0727742010605627
+ },
+ "generatedBy": "Friday Night Funkin' - v0.8.4",
+ "timeChanges": [
+  {
+   "t": 0,
+   "b": 0,
+   "bpm": 170,
+   "bt": [4, 4, 4, 4]
+  }
+ ]
+}

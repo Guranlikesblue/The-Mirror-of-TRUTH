@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "name": "stickers-oreca2",
+  "artist": "Guranlikesblue",
+  "stickers": [
+    "transitionSwag/stickers-oreca2/vetchSticker1", 
+    "transitionSwag/stickers-oreca2/vetchSticker2", 
+    "transitionSwag/stickers-oreca2/vetchSticker3",
+    "transitionSwag/stickers-oreca2/tuneSticker1", 
+    "transitionSwag/stickers-oreca2/tuneSticker2", 
+    "transitionSwag/stickers-oreca2/tuneSticker3",
+    "transitionSwag/stickers-oreca2/bot-typetempoSticker1", 
+    "transitionSwag/stickers-oreca2/bot-typetempoSticker2", 
+    "transitionSwag/stickers-oreca2/bot-typetempoSticker3"
+  ]
+}

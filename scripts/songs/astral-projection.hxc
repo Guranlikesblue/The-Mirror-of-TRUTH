@@ -1,0 +1,151 @@
+package TheMirrorOfTruth.songs;
+
+import funkin.play.song.Song;
+import funkin.play.notes.Strumline;
+import funkin.play.PlayState;
+import funkin.play.Countdown;
+import flixel.FlxSprite;
+import funkin.mobile.input.ControlsHandler;
+import flixel.FlxG;
+import funkin.Preferences;
+import funkin.FunkinMemory;
+import funkin.play.PlayStatePlaylist;
+import funkin.play.stage.Stage;
+import funkin.play.character.CharacterDataParser;
+import funkin.play.character.CharacterType;
+import funkin.data.stage.StageRegistry;
+import funkin.ui.ScriptedMusicBeatSubState;
+
+class AstralProjectionSong extends Song 
+{
+	public function new()
+	{
+		super("astral-projection");
+	}
+
+	public function onCreate(event)
+    {
+        super.onCreate(event);
+
+        var stage:Stage = StageRegistry.instance.fetchEntry('vsmead-nospeaker');
+        for (prop in stage._data.props) FunkinMemory.cacheTexture(Paths.image(prop.assetPath));
+        FunkinMemory.cacheTexture(Paths.image('characters/mead_assets'));
+		FunkinMemory.cacheTexture(Paths.image('characters/meadsSpeaker'));
+    }
+
+	public function onSongRetry(event)
+    {
+        super.onSongRetry(event);
+    
+        if (PlayState.instance.currentStage.id != PlayState.instance.currentChart.stage)
+            buildNewStage('truth');
+    }
+
+	public function onCountdownStart(event:CountdownScriptEvent)
+	{
+		super.onCountdownStart(event);
+
+		var state = PlayState.instance;
+		if (state == null) return;
+
+		PlayState.instance.opponentStrumline.x -= 2000;
+
+		state.healthBar.alpha = 0;
+		state.healthBarBG.alpha = 0;
+		state.iconP1.alpha = 0;
+		state.iconP2.alpha = 0;
+
+		PlayState.instance.comboPopUps.offsets = [-200, 200];
+
+    	if (FlxG.onMobile)
+    	{
+			return;
+    	} else {
+			final amplification:Float = (FlxG.width / FlxG.height) / (FlxG.initialWidth / FlxG.initialHeight);
+    		final playerStrumlineScale:Float = ((FlxG.height / FlxG.width) * 1.95) * amplification;
+    		final playerNoteSpacing:Float = ((FlxG.height / FlxG.width) * 4.5) * amplification;
+
+			PlayState.instance.playerStrumline.x = (FlxG.width - PlayState.instance.playerStrumline.width) / 7.5 + Constants.STRUMLINE_X_OFFSET;
+        	PlayState.instance.playerStrumline.setNoteSpacing(playerNoteSpacing);
+		}
+	}
+
+	public function onStepHit(event)
+    {
+        super.onStepHit(event);
+
+        if (event.step == 1280)
+        {
+            FlxG.camera.fade(0xFF000000, 12, true);
+        }
+		//if (event.step == )
+        //{
+        //    
+        //}
+    }
+	
+	function buildNewStage(stageId:String)
+    {
+        var bf:BaseCharacter = CharacterDataParser.fetchCharacter(PlayState.instance.currentStage.getBoyfriend()?.characterId);
+        var bfAnimation:String = PlayState.instance.currentStage.getBoyfriend().getCurrentAnimation();
+        var gf:BaseCharacter = CharacterDataParser.fetchCharacter(stageId == 'vsmead-nospeaker' ? 'speakermead' : 'gf-null');
+        var dad:BaseCharacter = CharacterDataParser.fetchCharacter(stageId == 'vsmead-nospeaker' ? 'mead' : 'vetch');
+
+        // Spawn Stage
+        PlayState.instance.remove(PlayState.instance.currentStage);
+        PlayState.instance.currentStage.kill();
+        for (sprite in PlayState.instance.currentStage.group)
+        {
+            if (sprite != null)
+            {
+                sprite.kill();
+                PlayState.instance.currentStage.group.remove(sprite);
+            }
+        }
+
+        PlayState.instance.currentStage = null;
+        PlayState.instance.currentStage = StageRegistry.instance.fetchEntry(stageId);
+
+        if (PlayState.instance.currentStage != null)
+        {
+            PlayState.instance.currentStage.revive();
+
+            PlayState.instance.resetCameraZoom();
+            PlayState.instance.currentStage.buildStage();
+            PlayState.instance.add(PlayState.instance.currentStage);
+        }
+
+        // Spawn Characters
+        if (bf != null)
+        {
+            if (PlayState.instance.currentStage.getBoyfriend() != null)
+            {
+                PlayState.instance.currentStage.getBoyfriend().destroy();
+            }
+            PlayState.instance.currentStage.addCharacter(bf, CharacterType.BF);
+            PlayState.instance.currentStage.getBoyfriend().playAnimation(bfAnimation, false, true);
+            trace(bfAnimation);
+        }
+
+        if (gf != null)
+        {
+            if (PlayState.instance.currentStage.getGirlfriend() != null)
+            {
+                PlayState.instance.currentStage.getGirlfriend().destroy();
+            }
+            PlayState.instance.currentStage.addCharacter(gf, CharacterType.GF);
+        }
+
+        if (dad != null)
+        {
+            if (PlayState.instance.currentStage.getDad() != null)
+            {
+                PlayState.instance.currentStage.getDad().destroy();
+            }
+            PlayState.instance.currentStage.addCharacter(dad, CharacterType.DAD);
+        }
+
+        PlayState.instance.currentStage.resetStage();
+        PlayState.instance.currentStage.refresh();
+    }
+}

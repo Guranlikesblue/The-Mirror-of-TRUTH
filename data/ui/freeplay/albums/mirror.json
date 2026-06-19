@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "name": "mirror",
+  "artists": ["Guranlikesblue"],
+  "albumArtAsset": "freeplay/albumRoll/mirror",
+  "albumTitleAsset": "freeplay/albumRoll/mirror-text"
+}

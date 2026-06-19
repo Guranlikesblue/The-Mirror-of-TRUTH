@@ -1,0 +1,121 @@
+{
+ "version": "1.0.2",
+ "name": "VsMead-NoSpeaker",
+ "props": [
+  {
+   "assetPath": "stages/vsMead/SkyvsMead",
+   "atlasSettings": null,
+   "name": "SkyvsMead",
+   "position": [-1067, -941],
+   "scale": 1.6,
+   "scroll": [0.1, 0.1],
+   "startingAnimation": ""
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": "stages/vsMead/vsmeadwave",
+     "atlasSettings": null,
+     "looped": true,
+     "name": "dark",
+     "prefix": "wave dark",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "danceEvery": 1,
+   "name": "WaveDark",
+   "position": [-954, 100],
+   "scale": 1,
+   "scroll": [0.4, 0.4],
+   "startingAnimation": "dark",
+   "zIndex": 1
+  },
+  {
+   "assetPath": "stages/vsMead/backIcevsMead",
+   "atlasSettings": null,
+   "name": "BackIceVsMead",
+   "position": [-870, -849],
+   "scale": 1.5,
+   "scroll": [0.5, 0.5],
+   "startingAnimation": "",
+   "zIndex": 2
+  },
+  {
+   "assetPath": "stages/vsMead/groundvsMead",
+   "atlasSettings": null,
+   "name": "GroundVsMead",
+   "position": [-920, -840],
+   "scale": [
+	1.7,
+	1.3
+],
+   "startingAnimation": "",
+   "zIndex": 3
+  },
+  {
+   "assetPath": "stages/vsMead/frontIcevsMead",
+   "atlasSettings": null,
+   "name": "FrontIceVsMead",
+   "position": [-394, -600],
+   "scale": [
+	1.1,
+	1.05
+],
+   "scroll": [0.8, 0.8],
+   "startingAnimation": "",
+   "zIndex": 4
+  },
+  {
+   "assetPath": "stages/vsMead/effectdarkvsMead",
+   "atlasSettings": null,
+   "name": "EffectDarkVsMead",
+   "position": [-930, -940],
+   "scale": 1.6,
+   "startingAnimation": "",
+   "zIndex": 25
+  },
+  {
+   "animations": [
+    {
+     "animType": null,
+     "assetPath": "stages/vsMead/vsmeadwave",
+     "atlasSettings": null,
+     "looped": true,
+     "name": "OG",
+     "prefix": "wave og",
+     "renderType": null
+    }
+   ],
+   "assetPath": "stages/vsMead/vsmeadwave",
+   "atlasSettings": null,
+   "blend": "screen",
+   "danceEvery": 1,
+   "name": "WaveOG",
+   "position": [-1064, 719],
+   "scale": 1,
+   "startingAnimation": "OG",
+   "zIndex": 500
+  }
+ ],
+ "characters": {
+  "bf": {
+   "cameraOffsets": [0, 0],
+   "position": [660, 1300],
+   "zIndex": 300
+  },
+  "dad": {
+   "cameraOffsets": [0, 0],
+   "position": [660, 1300],
+   "zIndex": 300
+  },
+  "gf": {
+   "cameraOffsets": [0, 0],
+   "position": [660, 1300],
+   "zIndex": 290
+  }
+ },
+ "cameraZoom": 0.5
+}

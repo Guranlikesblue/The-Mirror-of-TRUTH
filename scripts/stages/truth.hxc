@@ -1,0 +1,69 @@
+package TheMirrorOfTruth.songs;
+
+import flixel.FlxSprite;
+import flixel.util.FlxTimer;
+import funkin.audio.FunkinSound;
+import funkin.play.stage.Stage;
+import funkin.play.PlayState;
+import funkin.graphics.shaders.OverlayBlend;
+import funkin.util.HapticUtil;
+import funkin.util.Sequence;
+import funkin.FunkinMemory;
+
+class TruthStage extends Stage
+{
+  function new()
+  {
+    super('truth');
+  }
+
+  override function buildStage()
+  {
+    super.buildStage();
+
+    // There's some commented-out shader BS in the original code.
+    // I don't know what it's for, but it's not used in the game.
+    // If you want to re-add it, go find it in version control.
+
+    mirrorSequenceData = [{time: 2, callback: () -> resetmirror()}];
+
+    resetmirror();
+  }
+
+  override function onBeatHit(event:SongTimeScriptEvent)
+  {
+    // When overriding onBeatHit, make sure to call super.onBeatHit,
+    // otherwise boppers will not work.
+    super.onBeatHit(event);
+
+    if (FlxG.random.bool(10) && mirrorCanreflect) mirrorreflect();
+  }
+
+  var mirrorSequence:Sequence;
+  var mirrorSequenceData:Array<SequenceData>;
+
+  var mirrorCanreflect:Bool = false;
+
+  function resetmirror():Void
+  {
+    var mirror = getNamedProp('reflecttruth');
+
+    if (mirror == null) return;
+
+    // Props are inactive by default.
+    // Set active to true so position is calculated based on velocity.
+    mirror.active = true;
+
+    getNamedProp('reflecttruth').animation.play('idle');
+    mirrorCanreflect = true;
+  }
+
+  function mirrorreflect():Void
+  {
+    var mirror = getNamedProp('reflecttruth');
+    getNamedProp('reflecttruth').animation.play('reflect');
+    mirrorCanreflect = false;
+
+    mirrorSequence = new Sequence(mirrorSequenceData);
+  }
+}

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="meadsSpeaker.png">
+<SubTexture name="speaker beat0000" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0001" x="2204" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0002" x="0" y="1604" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0003" x="2204" y="1604" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0004" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0005" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0006" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0007" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0008" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0009" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0010" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0011" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0012" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0013" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0014" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0015" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0016" x="2204" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0017" x="0" y="1604" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0018" x="2204" y="1604" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0019" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0020" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0021" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0022" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0023" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0024" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0025" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0026" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0027" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0028" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+<SubTexture name="speaker beat0029" x="0" y="0" width="2204" height="1604" frameX="0" frameY="0" frameWidth="2204" frameHeight="1604" />
+</TextureAtlas>
